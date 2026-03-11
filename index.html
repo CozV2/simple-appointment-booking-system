@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Appointment Booking System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <div class="booking-card">
+      <h1>Book an Appointment</h1>
+      <p class="subtitle">
+        Appointments are available Monday to Saturday, from 10:00 to 21:00.
+      </p>
+
+      <form action="booking.php" method="POST" id="bookingForm">
+        <input type="text" name="full_name" placeholder="Full Name" required />
+        <input type="email" name="email" placeholder="Email Address" required />
+        <input type="text" name="phone" placeholder="Phone Number" required />
+
+        <select name="service_name" required>
+          <option value="">Select a Service</option>
+          <option value="Haircut">Haircut</option>
+          <option value="Consultation">Consultation</option>
+          <option value="Repair">Repair</option>
+          <option value="Maintenance">Maintenance</option>
+        </select>
+
+        <input type="date" name="booking_date" id="booking_date" required />
+
+        <select name="booking_time" id="booking_time" required>
+          <option value="">Select a Time</option>
+        </select>
+
+        <button type="submit">Book Now</button>
+      </form>
+    </div>
+  </div>
+
+ 
+<script src="script.js"></script>
+</body>
+</html>
